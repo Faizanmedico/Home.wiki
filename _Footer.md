@@ -4,7 +4,7 @@
 <head>
 <style>
 table, th, td {
-  border: 1px solid black;
+  border: 4px solid blue;
   border-collapse: collapse;
 }
 th, td {
